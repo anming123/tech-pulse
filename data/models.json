@@ -1,0 +1,58 @@
+[
+ {
+  "model": "Ergo",
+  "lab": "Amazon",
+  "kind": "Open-weight",
+  "date": "2026-12-01",
+  "note": "Amazon's first open-weight model: 1.1T MoE (55B active), coding/agents, custom license",
+  "source": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+ },
+ {
+  "model": "Gemini 4 Neon",
+  "lab": "Google",
+  "kind": "Frontier",
+  "date": "2026-11-18",
+  "note": "Newest Gemini 4 tier; secondary sources disagree on variant names and dates",
+  "source": "https://tecadmin.net/november-2026-ai-model-releases/"
+ },
+ {
+  "model": "GPT-6.2 Astra / Sol",
+  "lab": "OpenAI",
+  "kind": "Frontier",
+  "date": "2026-11-17",
+  "note": "Two-tier flagship (Astra $8/$40, Sol $2/$10 per M tokens); no official post found",
+  "source": "https://tecadmin.net/november-2026-ai-model-releases/"
+ },
+ {
+  "model": "Qwen4-Max",
+  "lab": "Alibaba (Qwen)",
+  "kind": "Frontier",
+  "date": "2026-11-16",
+  "note": "Alibaba's top model; API-only, no open weights; some sources say Qwen3.8-Max",
+  "source": "https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html"
+ },
+ {
+  "model": "Claude Fable 5.2",
+  "lab": "Anthropic",
+  "kind": "Frontier",
+  "date": "2026-11-09",
+  "note": "New top Claude tier above Opus 5.5",
+  "source": "https://tecadmin.net/november-2026-ai-model-releases/"
+ },
+ {
+  "model": "Mistral Large 4",
+  "lab": "Mistral",
+  "kind": "Open-weight",
+  "date": "2026-11-05",
+  "note": "General availability; weights posted Oct 29 under modified-MIT license",
+  "source": "https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html"
+ },
+ {
+  "model": "Kimi K3.1 Pro",
+  "lab": "Moonshot",
+  "kind": "Open-weight",
+  "date": "2026-11-02",
+  "note": "Weights on Hugging Face after Oct API launch; exact date disputed (Nov 2\u20134)",
+  "source": "https://multiai.co/blog/best-open-weight-ai-models"
+ }
+]

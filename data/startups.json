@@ -1,0 +1,101 @@
+[
+{
+"company": "Augment",
+"website": "https://www.goaugment.com",
+"category": "AI / LLM apps",
+"focus": "AI agents for freight and distribution",
+"round": "Series B",
+"amount_usd_m": 100,
+"valuation": "",
+"date": "2026-12-01",
+"source": "https://finance.yahoo.com/technology/ai/articles/augment-raises-100-million-expand-211112048.html"
+},
+{
+"company": "Kernel",
+"website": "https://www.onkernel.com",
+"category": "Dev tools",
+"focus": "Cloud browsers for AI agents",
+"round": "Series B",
+"amount_usd_m": 60,
+"valuation": "$600M",
+"date": "2026-12-01",
+"source": "https://urgent.news/2026/12/01/ai-browser-startup-kernel-raises-60m"
+},
+{
+"company": "Reonic",
+"website": "https://reonic.com",
+"category": "AI / LLM apps",
+"focus": "AI software for renewable-energy installers",
+"round": "Series B",
+"amount_usd_m": 46,
+"valuation": "",
+"date": "2026-12-01",
+"source": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers/"
+},
+{
+"company": "Sunrise Robotics",
+"website": "https://sunriserobotics.co",
+"category": "Robotics & hardware",
+"focus": "Industrial robotics",
+"round": "Series A",
+"amount_usd_m": 40,
+"valuation": "",
+"date": "2026-12-01",
+"source": "https://startupcorners.com/digest/funding-digest-2026-12-02"
+},
+{
+"company": "Alike",
+"website": "https://alike.dev",
+"category": "Dev tools",
+"focus": "Coordination layer for AI coding agents",
+"round": "Seed",
+"amount_usd_m": 5.5,
+"valuation": "",
+"date": "2026-11-30",
+"source": "https://dealroom.co/news/177079-alike-raises-5-5m-to-keep-ai-coding-agents-from-duplicating-work/"
+},
+{
+"company": "Unsiloed AI",
+"website": "https://www.unsiloed.ai",
+"category": "AI / LLM apps",
+"focus": "Document data extraction for AI",
+"round": "Seed",
+"amount_usd_m": 7.5,
+"valuation": "",
+"date": "2026-11-30",
+"source": "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4"
+},
+{
+"company": "MegaRobo",
+"website": "",
+"category": "Robotics & hardware",
+"focus": "Lab automation robotics",
+"round": "Undisclosed",
+"amount_usd_m": 200,
+"valuation": "",
+"date": "2026-11",
+"source": "https://inforcapital.com/blog/2026-11-29-ai-startups-raise-902-million-in-one-weekheres-why-later-stage-rounds-are-the-new-frontier/"
+},
+{
+"company": "Avicena",
+"website": "https://avicena.tech",
+"category": "Robotics & hardware",
+"focus": "Optical chip interconnects for AI",
+"round": "Series C",
+"amount_usd_m": 100,
+"valuation": "",
+"date": "2026-11",
+"source": "https://inforcapital.com/blog/2026-11-29-ai-startups-raise-902-million-in-one-weekheres-why-later-stage-rounds-are-the-new-frontier/"
+},
+{
+"company": "Linq",
+"website": "https://linqapp.com",
+"category": "Dev tools",
+"focus": "Infrastructure for AI agents to use phones and computers",
+"round": "Series B",
+"amount_usd_m": 90,
+"valuation": ">$400M (unconfirmed)",
+"date": "2026-11-18",
+"source": "https://theaiinsider.tech/2026/11/26/linq-raises-90m-in-new-funding-led-by-andreessen-horowitz-to-build-the-infrastructure-platform-for-ai-agents/"
+}
+]

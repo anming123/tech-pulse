@@ -1,0 +1,10 @@
+[
+{"skill":"Python","track":"Both","evidence":"Most common skill in one sample: 82 of ~120 ML intern postings","source":"https://www.extern.com/post/ai-ml-internships-summer-2027-guide"},
+{"skill":"SQL","track":"Both","evidence":"Baseline in data and analytics intern postings (e.g. Intuit 2027)","source":"https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536"},
+{"skill":"PyTorch / deep learning frameworks","track":"Data/AI","evidence":"What separates ML roles from general data science roles","source":"https://www.extern.com/post/ai-ml-internships-summer-2027-guide"},
+{"skill":"Generative AI and LLMs","track":"Data/AI","evidence":"Named explicitly in 2027 postings (C3 AI, Intuit)","source":"https://c3.ai/job-description?gh_jid=8738918002"},
+{"skill":"Agentic AI and LLMOps","track":"Data/AI","evidence":"C3 AI and Assurant 2027 postings ask for agentic AI / LLMOps","source":"https://freehire.me/jobs/summer-2027-ai-and-data-science-internship-assurant-v3kqpydz"},
+{"skill":"Experiments, A/B tests and statistics","track":"Business/Product","evidence":"Core to product analytics roles (Intuit 2027 AI Science intern)","source":"https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536"},
+{"skill":"AI-augmented analytics workflows","track":"Business/Product","evidence":"Named as the 2027 differentiator for analytics interns","source":"https://www.extern.com/post/data-analytics-internships-summer-2027-guide"},
+{"skill":"Research experience (papers, thesis projects)","track":"Data/AI","evidence":"Preferred for Google Student Researcher","source":"https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027"}
+]

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech Pulse</title>
+<meta name="description" content="Daily internship radar, tech stocks, startup rounds and AI model releases.">
+<meta name="theme-color" content="#f8f3e8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Tech Pulse">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Serif&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div>
+      <p class="hello" id="greeting">Good morning</p>
+      <h1 id="page-title">Internships</h1>
+    </div>
+    <button class="round" id="refresh" type="button" aria-label="Reload today's data">↻</button>
+  </div>
+</header>
+
+<main>
+  <!-- Internships -->
+  <section class="page" id="internships" aria-labelledby="t-internships">
+    <h2 class="sr" id="t-internships">Internships</h2>
+    <div class="cards3">
+      <article class="card y count">
+        <div class="label">Next deadline</div>
+        <div class="big" id="next-days">—</div>
+        <p id="next-name">Loading…</p>
+      </article>
+      <article class="card b count">
+        <div class="label">Internship 1 · Sep 2027</div>
+        <div class="big"><span id="sep-days">—</span><small>days</small></div>
+        <p>Dutch/EU thesis and off-cycle roles open about 3–6 months ahead: from ~March 2027.</p>
+      </article>
+      <article class="card p count">
+        <div class="label">Internship 2 · Feb 2028</div>
+        <div class="big"><span id="feb-days">—</span><small>days</small></div>
+        <p>Apply from ~August 2027. Google's 2028 Student Researcher round is expected in autumn.</p>
+      </article>
+    </div>
+
+    <article class="card g">
+      <div class="head"><h3>Your timeline</h3><span class="kicker"><span class="pill t-Sep">Sep 2027</span> <span class="pill t-Feb">Feb 2028</span></span></div>
+      <ol class="steps" id="steps"></ol>
+    </article>
+
+    <article class="card">
+      <div class="head"><h3>Programs to target</h3></div>
+      <div class="chips" role="group" aria-label="Internship window" data-group="target">
+        <button type="button" class="chip on" data-v="">Both</button>
+        <button type="button" class="chip" data-v="Sep 2027">Sep 2027</button>
+        <button type="button" class="chip" data-v="Feb 2028">Feb 2028</button>
+      </div>
+      <div class="chips" role="group" aria-label="Track" data-group="track">
+        <button type="button" class="chip on" data-v="">All tracks</button>
+        <button type="button" class="chip" data-v="Data/AI">Data/AI</button>
+        <button type="button" class="chip" data-v="Business/Product">Business/Product</button>
+      </div>
+      <p class="kicker">Open: apply now · Expected: not posted yet (timing estimated) · Watch: set a job alert</p>
+      <ul class="list" id="programs"></ul>
+    </article>
+
+    <article class="card" id="tracker">
+      <div class="head"><h3>My applications</h3><span class="kicker">Saved only on this device</span></div>
+      <ul class="list" id="apps"></ul>
+      <details class="add">
+        <summary>Add an application</summary>
+        <form id="app-form" class="form">
+          <label for="f-company">Company<input id="f-company" required maxlength="80" placeholder="Google" autocomplete="off"></label>
+          <label for="f-role">Role<input id="f-role" required maxlength="120" placeholder="Student Researcher" autocomplete="off"></label>
+          <label for="f-target">Window<select id="f-target"><option>Sep 2027</option><option>Feb 2028</option></select></label>
+          <label for="f-deadline">Deadline<input id="f-deadline" type="date" min="2026-01-01" max="2029-12-31"></label>
+          <label for="f-status">Status<select id="f-status"><option>To apply</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label>
+          <label for="f-link">Link<input id="f-link" type="url" maxlength="400" placeholder="https://…"></label>
+          <button class="btn" type="submit">Add application</button>
+        </form>
+      </details>
+      <div class="row-actions">
+        <button type="button" class="mini" id="export">Export backup</button>
+        <label class="mini file">Import backup<input type="file" id="import" accept="application/json,.json"></label>
+      </div>
+      <p class="msg" id="app-msg" role="status" hidden></p>
+    </article>
+
+    <article class="card">
+      <div class="head"><h3>Google watch</h3><span class="kicker">Hiring, layoffs, programs</span></div>
+      <ul class="feed" id="watch"></ul>
+    </article>
+
+    <article class="card">
+      <div class="head"><h3>Skills postings ask for</h3></div>
+      <div class="skills" id="skills"></div>
+      <ul class="skill-list" id="skill-list"></ul>
+    </article>
+  </section>
+
+  <!-- Stocks -->
+  <section class="page" id="stocks" aria-labelledby="t-stocks" hidden>
+    <h2 class="sr" id="t-stocks">Stocks</h2>
+    <p class="lede" id="stocks-lede">Loading…</p>
+    <div class="cards3">
+      <article class="card y"><div class="label">S&amp;P 500</div><div class="big" id="spx-close">—</div><span class="chg" id="spx-chg">—</span></article>
+      <article class="card b"><div class="label">Nasdaq Composite</div><div class="big" id="comp-close">—</div><span class="chg" id="comp-chg">—</span></article>
+      <article class="card ring-card"><div class="ring" id="ring"></div><p><b>Breadth.</b> <span id="breadth">—</span> of your stocks closed higher.</p></article>
+    </div>
+    <article class="card p">
+      <div class="head"><h3>Who moved</h3><span class="kicker">% change at close</span></div>
+      <div class="chart" id="movers"></div>
+    </article>
+    <ul class="list card" id="stock-list"></ul>
+  </section>
+
+  <!-- Startups -->
+  <section class="page" id="startups" aria-labelledby="t-startups" hidden>
+    <h2 class="sr" id="t-startups">Startups</h2>
+    <p class="lede" id="startups-lede">Loading…</p>
+    <div class="chips" role="group" aria-label="Startup category" data-group="cat">
+      <button type="button" class="chip on" data-v="">All</button>
+      <button type="button" class="chip" data-v="AI / LLM apps">AI / LLM apps</button>
+      <button type="button" class="chip" data-v="Dev tools">Dev tools</button>
+      <button type="button" class="chip" data-v="Robotics &amp; hardware">Robotics</button>
+    </div>
+    <article class="card">
+      <div class="head"><h3>Latest round size</h3><span class="kicker">US$ millions</span></div>
+      <div class="legend"><span><i style="background:#f7df6e"></i>AI / LLM apps</span><span><i style="background:#b3cdf3"></i>Dev tools</span><span><i style="background:#f6b9d9"></i>Robotics &amp; hardware</span></div>
+      <div class="chart" id="funding"></div>
+    </article>
+    <ul class="list card" id="startup-list"></ul>
+  </section>
+
+  <!-- Models -->
+  <section class="page" id="models" aria-labelledby="t-models" hidden>
+    <h2 class="sr" id="t-models">Models</h2>
+    <p class="lede">Important new AI models, newest first.</p>
+    <ul class="list card" id="model-list"></ul>
+  </section>
+
+  <p class="updated" id="updated"></p>
+</main>
+
+<nav class="tabbar" aria-label="Pages">
+  <a class="tab" href="#internships" data-page="internships"><span class="ic" aria-hidden="true">✦</span>Internships</a>
+  <a class="tab" href="#stocks" data-page="stocks"><span class="ic" aria-hidden="true">↗</span>Stocks</a>
+  <a class="tab" href="#startups" data-page="startups"><span class="ic" aria-hidden="true">✺</span>Startups</a>
+  <a class="tab" href="#models" data-page="models"><span class="ic" aria-hidden="true">◎</span>Models</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
