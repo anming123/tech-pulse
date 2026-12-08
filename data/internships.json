@@ -167,5 +167,70 @@
   "url": "https://www.rolandberger.com/en/Join/",
   "note": "4\u20136 months, rolling postings; check for autumn 2027 / winter 2028 starts.",
   "source": "https://www.the-inroad.com/off-cycle-internships/technology/munich"
+ },
+ {
+  "company": "Unbabel",
+  "program": "AI Engineer Intern (Lisbon)",
+  "track": "Data/AI",
+  "region": "Europe",
+  "location": "Lisbon, Portugal",
+  "fits": "Sep 2027",
+  "status": "Watch",
+  "deadline": "",
+  "url": "https://careers.unbabel.com/",
+  "note": "Lisbon pick: past posting was 3 months at about EUR 1,000/month gross, closest to a 10-week stay. Now part of TransPerfect.",
+  "source": "https://jobs.scalevp.com/companies/unbabel/jobs/39062752-ai-engineer-intern"
+ },
+ {
+  "company": "Feedzai",
+  "program": "Research & Engineering internship (Lisbon)",
+  "track": "Data/AI",
+  "region": "Europe",
+  "location": "Lisbon, Portugal",
+  "fits": "Sep 2027",
+  "status": "Watch",
+  "deadline": "",
+  "url": "https://careers.feedzai.com/",
+  "note": "Lisbon pick: AI fraud detection, paid internships; long internships usually posted by April. Ask about a ~10-week curricular internship.",
+  "source": "https://careers.feedzai.com/?p=11"
+ },
+ {
+  "company": "Mastercard",
+  "program": "Data Scientist Intern (Lisbon)",
+  "track": "Data/AI",
+  "region": "Europe",
+  "location": "Lisbon, Portugal",
+  "fits": "Sep 2027",
+  "status": "Watch",
+  "deadline": "",
+  "url": "https://careers.mastercard.com/",
+  "note": "Lisbon pick: exactly 10 weeks, but a summer programme (Jun-Aug), not September. For penultimate-year master's students.",
+  "source": "https://builtin.com/job/data-scientist-intern-2026-lisbon-portugal/8166200"
+ },
+ {
+  "company": "Mercedes-Benz.io",
+  "program": "Engineering internships (Lisbon)",
+  "track": "Data/AI",
+  "region": "Europe",
+  "location": "Lisbon or Braga, Portugal (hybrid)",
+  "fits": "Sep 2027",
+  "status": "Watch",
+  "deadline": "",
+  "url": "https://www.mercedes-benz.io/jobs",
+  "note": "Lisbon pick: software hub of Mercedes-Benz with many internships (cloud, frontend, QA, design); more engineering than AI.",
+  "source": "https://mbio.recruitee.com/o/cloudops-engineer-internship-fmx"
+ },
+ {
+  "company": "Revolut",
+  "program": "Data / analyst roles (Lisbon)",
+  "track": "Business/Product",
+  "region": "Europe",
+  "location": "Lisbon, Portugal",
+  "fits": "Sep 2027",
+  "status": "Watch",
+  "deadline": "",
+  "url": "https://www.revolut.com/careers/",
+  "note": "Lisbon pick: data and analyst roles in Lisbon; 2027 programme recruited May-Dec 2026, so watch the next cycle.",
+  "source": "https://www.revolut.com/careers/"
  }
 ]
