@@ -1,5 +1,45 @@
 [
  {
+  "model": "Qwen4-35B-A3B",
+  "lab": "Alibaba (Qwen)",
+  "kind": "Open-weight",
+  "date": "2026-12-04",
+  "note": "Apache 2.0 multimodal MoE (text, image, video), 1M-token context",
+  "source": "https://llmgateway.io/timeline"
+ },
+ {
+  "model": "MiniMax M4",
+  "lab": "MiniMax",
+  "kind": "Frontier",
+  "date": "2026-12-03",
+  "note": "Listed by several trackers; one says weights not released",
+  "source": "https://www.nocode.mba/ai-release-tracker/2026/12"
+ },
+ {
+  "model": "Molmo 3 (4B, 8B)",
+  "lab": "Ai2",
+  "kind": "Open-weight",
+  "date": "2026-12-03",
+  "note": "Fully open vision-language model family",
+  "source": "https://www.nocode.mba/ai-release-tracker/2026/12"
+ },
+ {
+  "model": "Gemini 4 Live / Live Translate",
+  "lab": "Google",
+  "kind": "Frontier",
+  "date": "2026-12-02",
+  "note": "Real-time voice and translation models; date per Gemini API changelog",
+  "source": "https://themodelgap.com/new-ai-models"
+ },
+ {
+  "model": "GLM 5.4",
+  "lab": "Z.ai",
+  "kind": "Open-weight",
+  "date": "2026-12-02",
+  "note": "Reported in more than one tracker; weights status unconfirmed",
+  "source": "https://www.nocode.mba/ai-release-tracker/2026/12"
+ },
+ {
   "model": "Ergo",
   "lab": "Amazon",
   "kind": "Open-weight",
@@ -20,7 +60,7 @@
   "lab": "OpenAI",
   "kind": "Frontier",
   "date": "2026-11-17",
-  "note": "Two-tier flagship (Astra $8/$40, Sol $2/$10 per M tokens); no official post found",
+  "note": "Two-tier flagship; trackers differ on dates (Sol in ChatGPT Nov 23); no official post found",
   "source": "https://tecadmin.net/november-2026-ai-model-releases/"
  },
  {
@@ -28,7 +68,7 @@
   "lab": "Alibaba (Qwen)",
   "kind": "Frontier",
   "date": "2026-11-16",
-  "note": "Alibaba's top model; API-only, no open weights; some sources say Qwen3.8-Max",
+  "note": "Alibaba's top model; API-only; some sources say Qwen3.8-Max",
   "source": "https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html"
  },
  {
@@ -38,21 +78,5 @@
   "date": "2026-11-09",
   "note": "New top Claude tier above Opus 5.5",
   "source": "https://tecadmin.net/november-2026-ai-model-releases/"
- },
- {
-  "model": "Mistral Large 4",
-  "lab": "Mistral",
-  "kind": "Open-weight",
-  "date": "2026-11-05",
-  "note": "General availability; weights posted Oct 29 under modified-MIT license",
-  "source": "https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html"
- },
- {
-  "model": "Kimi K3.1 Pro",
-  "lab": "Moonshot",
-  "kind": "Open-weight",
-  "date": "2026-11-02",
-  "note": "Weights on Hugging Face after Oct API launch; exact date disputed (Nov 2\u20134)",
-  "source": "https://multiai.co/blog/best-open-weight-ai-models"
  }
 ]

@@ -1,10 +1,66 @@
 [
-{"date":"2026-12-13","milestone":"Google Student Researcher 2027 (EMEA) closes","target":"Sep 2027","kind":"Deadline","note":"Applications reviewed on a rolling basis, so earlier is better.","source":"https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027"},
-{"date":"2027-03-01","milestone":"Dutch and EU thesis/off-cycle roles for a September start start appearing","target":"Sep 2027","kind":"Window opens","note":"Typical lead time is 3–6 months before the start. Check weekly from March.","source":"https://www.the-inroad.com/off-cycle-internships/machine-learning-and-ai/netherlands"},
-{"date":"2027-06-15","milestone":"Aim to have a September 2027 internship signed","target":"Sep 2027","kind":"Target","note":"Leaves time for contracts, visa or housing.","source":"https://www.extern.com/post/when-to-apply-for-internships-guide"},
-{"date":"2027-09-01","milestone":"Internship 1 starts","target":"Sep 2027","kind":"Start","note":"Your first internship window.","source":""},
-{"date":"2027-08-15","milestone":"Thesis/off-cycle roles for a February start start appearing","target":"Feb 2028","kind":"Window opens","note":"Same 3–6 month lead time, counted back from February.","source":"https://www.the-inroad.com/off-cycle-internships/machine-learning-and-ai/netherlands"},
-{"date":"2027-10-15","milestone":"Google Student Researcher 2028 (EMEA) expected to open","target":"Feb 2028","kind":"Window opens","note":"Estimate based on the 2027 cycle.","source":"https://opportunitiesforimpact.com/google-student-researcher-program-2027/"},
-{"date":"2027-12-13","milestone":"Expected close of Google Student Researcher 2028 (EMEA)","target":"Feb 2028","kind":"Deadline","note":"Estimate based on the 2027 cycle; confirm when it is posted.","source":"https://opportunitiesforimpact.com/google-student-researcher-program-2027/"},
-{"date":"2028-02-01","milestone":"Internship 2 starts","target":"Feb 2028","kind":"Start","note":"Your second internship window.","source":""}
+ {
+  "date": "2026-12-13",
+  "milestone": "Google Student Researcher 2027 (EMEA) closes",
+  "target": "Sep 2027",
+  "kind": "Deadline",
+  "note": "Rolling review, so earlier is better. One aggregator lists 9 Dec for Z\u00fcrich; Google's posting says 13 Dec.",
+  "source": "https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027"
+ },
+ {
+  "date": "2027-03-01",
+  "milestone": "Dutch and EU thesis/off-cycle roles for a September start start appearing",
+  "target": "Sep 2027",
+  "kind": "Window opens",
+  "note": "Estimate: typical lead time is 3\u20136 months before the start. Check weekly from March.",
+  "source": "https://www.the-inroad.com/off-cycle-internships/machine-learning-and-ai/netherlands"
+ },
+ {
+  "date": "2027-06-15",
+  "milestone": "Aim to have a September 2027 internship signed",
+  "target": "Sep 2027",
+  "kind": "Target",
+  "note": "Leaves time for contracts, visa or housing.",
+  "source": "https://www.extern.com/post/when-to-apply-for-internships-guide"
+ },
+ {
+  "date": "2027-09-01",
+  "milestone": "Internship 1 starts",
+  "target": "Sep 2027",
+  "kind": "Start",
+  "note": "Your first internship window.",
+  "source": ""
+ },
+ {
+  "date": "2027-08-15",
+  "milestone": "Thesis/off-cycle roles for a February start start appearing",
+  "target": "Feb 2028",
+  "kind": "Window opens",
+  "note": "Same 3\u20136 month lead time, counted back from February.",
+  "source": "https://www.the-inroad.com/off-cycle-internships/machine-learning-and-ai/netherlands"
+ },
+ {
+  "date": "2027-10-15",
+  "milestone": "Google Student Researcher 2028 (EMEA) expected to open",
+  "target": "Feb 2028",
+  "kind": "Window opens",
+  "note": "Estimate based on the 2027 cycle.",
+  "source": "https://opportunitiesforimpact.com/google-student-researcher-program-2027/"
+ },
+ {
+  "date": "2027-12-13",
+  "milestone": "Expected close of Google Student Researcher 2028 (EMEA)",
+  "target": "Feb 2028",
+  "kind": "Deadline",
+  "note": "Estimate based on the 2027 cycle; confirm when it is posted.",
+  "source": "https://opportunitiesforimpact.com/google-student-researcher-program-2027/"
+ },
+ {
+  "date": "2028-02-01",
+  "milestone": "Internship 2 starts",
+  "target": "Feb 2028",
+  "kind": "Start",
+  "note": "Your second internship window.",
+  "source": ""
+ }
 ]
