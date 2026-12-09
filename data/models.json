@@ -1,5 +1,21 @@
 [
  {
+  "model": "Nano Banana 3",
+  "lab": "Google",
+  "kind": "Frontier",
+  "date": "2026-12-08",
+  "note": "Image generation/editing with editable layers; in Gemini app, Search and API",
+  "source": "https://www.iclarified.com/104217/google-launches-nano-banana-3-with-layer-based-image-editing"
+ },
+ {
+  "model": "Muse Ember 1.1",
+  "lab": "Meta",
+  "kind": "Frontier",
+  "date": "2026-12-08",
+  "note": "Update a month after 1.0; 30% lower token prices, 1M context; date per trackers",
+  "source": "https://ashutoshai.com/ai-compass/2026/12/08/"
+ },
+ {
   "model": "Qwen4-35B-A3B",
   "lab": "Alibaba (Qwen)",
   "kind": "Open-weight",
@@ -13,14 +29,6 @@
   "kind": "Frontier",
   "date": "2026-12-03",
   "note": "Listed by several trackers; one says weights not released",
-  "source": "https://www.nocode.mba/ai-release-tracker/2026/12"
- },
- {
-  "model": "Molmo 3 (4B, 8B)",
-  "lab": "Ai2",
-  "kind": "Open-weight",
-  "date": "2026-12-03",
-  "note": "Fully open vision-language model family",
   "source": "https://www.nocode.mba/ai-release-tracker/2026/12"
  },
  {

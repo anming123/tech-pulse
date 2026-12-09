@@ -3,9 +3,17 @@
   "company": "Google",
   "signal": "Program",
   "headline": "Student Researcher 2027 (EMEA, incl. Amsterdam) still open; closes 13 Dec 2026",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "impact": "Positive",
   "source": "https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027"
+ },
+ {
+  "company": "Google",
+  "signal": "News",
+  "headline": "Construction of Belgian data centre near Charleroi halted after permit ruling",
+  "date": "2026-12",
+  "impact": "Caution",
+  "source": "https://dataxconnect.com/weekly-data-centre-news-4th-december-2026/"
  },
  {
   "company": "Google",
@@ -38,5 +46,13 @@
   "date": "2026-11",
   "impact": "Neutral",
   "source": "https://www.weekday.works/post/google-layoffs-2026"
+ },
+ {
+  "company": "Google",
+  "signal": "Hiring",
+  "headline": "About 7,200 open Google roles listed on 6 Dec, mostly Mountain View (aggregator count)",
+  "date": "2026-12-06",
+  "impact": "Neutral",
+  "source": "https://jobspipe.dev/hiring/goo.gle/layoffs"
  }
 ]

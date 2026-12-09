@@ -11,6 +11,28 @@
   "source": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
  },
  {
+  "company": "Overland AI",
+  "website": "",
+  "category": "Robotics & hardware",
+  "focus": "Autonomous military ground vehicles (Seattle)",
+  "round": "Series B",
+  "amount_usd_m": 360,
+  "valuation": "$1.5B",
+  "date": "2026-12-08",
+  "source": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+ },
+ {
+  "company": "Atom Computing",
+  "website": "https://atom-computing.com",
+  "category": "Robotics & hardware",
+  "focus": "Neutral-atom quantum computers",
+  "round": "Series D",
+  "amount_usd_m": 355,
+  "valuation": "$5.9B (Reuters: ~$6B)",
+  "date": "2026-12-08",
+  "source": "https://fourweekmba.com/ai-4-ai-startups-raised-606m-atom-computing-took-355m-of-it/"
+ },
+ {
   "company": "TerraFirma",
   "website": "https://terrafirma.inc",
   "category": "Robotics & hardware",
@@ -33,15 +55,15 @@
   "source": "https://startupcorners.com/digest/funding-digest-2026-12-02"
  },
  {
-  "company": "Embo",
+  "company": "Mecka",
   "website": "",
   "category": "Robotics & hardware",
-  "focus": "Robotics",
-  "round": "Seed",
-  "amount_usd_m": 110,
-  "valuation": "",
-  "date": "2026-12-01",
-  "source": "https://aifunding.me/deals"
+  "focus": "Robotics training data for AI labs",
+  "round": "Series C",
+  "amount_usd_m": 126,
+  "valuation": "$1.4B",
+  "date": "2026-12-08",
+  "source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
  },
  {
   "company": "DatologyAI",
@@ -66,6 +88,17 @@
   "source": "https://startuprise.co.uk/viktor-raises-100mn"
  },
  {
+  "company": "Ceres",
+  "website": "",
+  "category": "Robotics & hardware",
+  "focus": "Photonic AI chips (formerly OptiCore)",
+  "round": "Series A",
+  "amount_usd_m": 65,
+  "valuation": "",
+  "date": "2026-12-08",
+  "source": "https://techstartups.com/2026/12/09/startup-funding-news-today-december-9-2026-overland-ai-brain-co-ceres-inco-ai-mecka-mottu-more/"
+ },
+ {
   "company": "Kernel",
   "website": "",
   "category": "Dev tools",
@@ -77,69 +110,47 @@
   "source": "https://startupcorners.com/digest/funding-digest-2026-12-02"
  },
  {
-  "company": "Sunrise Robotics",
+  "company": "Reflexivity",
   "website": "",
-  "category": "Robotics & hardware",
-  "focus": "AI-trained robotic work cells for factories",
-  "round": "Series A",
-  "amount_usd_m": 40,
-  "valuation": "",
-  "date": "2026-12-01",
-  "source": "https://agenccy.ai/ai-funding/2026-12/01/"
- },
- {
-  "company": "Hiverge",
-  "website": "",
-  "category": "Dev tools",
-  "focus": "Multi-agent algorithm discovery platform (Cambridge, UK)",
-  "round": "Series A",
-  "amount_usd_m": 40,
+  "category": "AI / LLM apps",
+  "focus": "AI investment research; round led by LSEG",
+  "round": "Undisclosed",
+  "amount_usd_m": 52,
   "valuation": "",
   "date": "2026-12",
-  "source": "https://aifunding.me/deals"
+  "source": "https://www.thecodew.com/2026/12/startup-funding-watch-december-9.html"
  },
  {
-  "company": "Mint Security",
+  "company": "Formal",
   "website": "",
   "category": "Dev tools",
-  "focus": "Security for AI agents",
+  "focus": "Data-access security",
   "round": "Series A",
   "amount_usd_m": 35,
   "valuation": "",
-  "date": "2026-12-01",
-  "source": "https://agenccy.ai/ai-funding/2026-12/"
+  "date": "2026-12-09",
+  "source": "https://techstartups.com/2026/12/09/startup-funding-news-today-december-9-2026-overland-ai-brain-co-ceres-inco-ai-mecka-mottu-more/"
  },
  {
-  "company": "Ripik Technology",
+  "company": "Concept",
   "website": "",
-  "category": "Robotics & hardware",
-  "focus": "Physical AI for heavy industry",
-  "round": "Series A",
-  "amount_usd_m": 14,
-  "valuation": "",
-  "date": "2026-12-02",
-  "source": "https://agenccy.ai/ai-funding/2026-12/"
- },
- {
-  "company": "Newtwen",
-  "website": "",
-  "category": "Robotics & hardware",
-  "focus": "Physical AI platform",
+  "category": "AI / LLM apps",
+  "focus": "Training AI agents as coworkers",
   "round": "Seed",
-  "amount_usd_m": null,
+  "amount_usd_m": 18,
   "valuation": "",
-  "date": "2026-12-02",
-  "source": "https://startupcorners.com/digest/funding-digest-2026-12-02"
+  "date": "2026-12-08",
+  "source": "https://piqmarkets.com/story/concept-raises-18m-seed-to-train-ai-agents-as-coworkers"
  },
  {
-  "company": "Olivaw",
+  "company": "AgentPhone",
   "website": "",
-  "category": "Robotics & hardware",
-  "focus": "Vendor-neutral robot fleet orchestration (Munich)",
+  "category": "Dev tools",
+  "focus": "Phone numbers for AI agents",
   "round": "Seed",
-  "amount_usd_m": null,
+  "amount_usd_m": 4.5,
   "valuation": "",
-  "date": "2026-12-03",
-  "source": "https://roboticsandautomationnews.com/2026/12/03/olivaw-raises-seed-funding-to-coordinate-commercial-robot-fleets-and-building-infrastructure/107853/"
+  "date": "2026-12-09",
+  "source": "https://piqmarkets.com/story/agentphone-raises-4-5m-seed-to-give-ai-agents-phone-numbers"
  }
 ]

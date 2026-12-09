@@ -1,172 +1,172 @@
 [
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "SPX",
   "name": "S&P 500",
   "group": "Index",
-  "close": 7222.54,
-  "change_pct": -1.02,
-  "note": "AP close; another tape shows 7,229.36 (\u22120.93%)",
-  "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html"
+  "close": 7257.08,
+  "change_pct": 0.48,
+  "note": "Rebound after a ~1% drop on Monday; Fed decision Wed 9 Dec",
+  "source": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "COMP",
   "name": "Nasdaq Composite",
   "group": "Index",
-  "close": 23826.04,
-  "change_pct": -1.49,
-  "note": "Tech-led selloff; Nvidia filing delay",
-  "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html"
+  "close": 24026.11,
+  "change_pct": 0.84,
+  "note": "",
+  "source": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "AAPL",
   "name": "Apple",
   "group": "Big Tech",
-  "close": 349.46,
-  "change_pct": 1.0,
-  "note": "Approximate; held up as chips fell",
-  "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
+  "close": 354.05,
+  "change_pct": 1.3,
+  "note": "% change approximate",
+  "source": "https://www.fool.com/research/largest-companies-by-market-cap/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "MSFT",
   "name": "Microsoft",
   "group": "Big Tech",
-  "close": 458.57,
-  "change_pct": 1.9,
-  "note": "Some sources show 458.72",
-  "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
+  "close": 476.88,
+  "change_pct": 3.99,
+  "note": "Led a software rebound",
+  "source": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "GOOGL",
-  "name": "Alphabet",
+  "name": "Alphabet (A)",
   "group": "Big Tech",
-  "close": null,
-  "change_pct": 0.9,
-  "note": "Close reported between $283.98 and $287.75; ex-dividend day",
-  "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
+  "close": 284.55,
+  "change_pct": -1.1,
+  "note": "% approximate; sources mix GOOGL and GOOG",
+  "source": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "AMZN",
   "name": "Amazon",
   "group": "Big Tech",
-  "close": 255.26,
-  "change_pct": 0.29,
-  "note": "",
-  "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
+  "close": 259.43,
+  "change_pct": 1.6,
+  "note": "% change approximate",
+  "source": "https://www.fool.com/research/largest-companies-by-market-cap/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "META",
-  "name": "Meta",
+  "name": "Meta Platforms",
   "group": "Big Tech",
-  "close": 650.6,
-  "change_pct": 3.98,
-  "note": "Muse AI app launched in Europe; one source says +4.6%",
-  "source": "https://news.futunn.com/en/post/1006702320/top-20-by-trading-volume-meta-rose-4-against-the"
+  "close": 660.62,
+  "change_pct": 1.5,
+  "note": "% change approximate",
+  "source": "https://www.fool.com/research/largest-companies-by-market-cap/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "NVDA",
   "name": "Nvidia",
   "group": "AI chips",
-  "close": 130.87,
-  "change_pct": -5.72,
-  "note": "Delayed 10-Q, material weakness disclosed",
-  "source": "https://gsmglobalnews.com/article/d20261207-mail-marketclose1.html"
+  "close": 129.86,
+  "change_pct": -0.77,
+  "note": "5th straight loss; 10-Q filing delay weighed on Monday",
+  "source": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-9-2026/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "AMD",
   "name": "AMD",
   "group": "AI chips",
-  "close": 428.69,
-  "change_pct": -4.98,
+  "close": 418.96,
+  "change_pct": -2.27,
   "note": "",
-  "source": "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-8-2026/"
+  "source": "https://admiralmarkets.com/analytics/traders-blog/amd-stock-down-36-from-record"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "AVGO",
   "name": "Broadcom",
   "group": "AI chips",
-  "close": 310.22,
-  "change_pct": -2.19,
-  "note": "",
-  "source": "https://www.heygotrade.com/en/news/broadcom-avgo-stock-news-december-8-2026/"
+  "close": 312.04,
+  "change_pct": 0.59,
+  "note": "Earnings due after close 9 Dec",
+  "source": "https://journalarta.com/en/2026/12/09/broadcom-stock-steadies-near-312-a-day-before-its-21-7-billion-ai-revenue-test/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "TSM",
   "name": "TSMC (ADR)",
   "group": "AI chips",
-  "close": null,
-  "change_pct": -4.93,
-  "note": "ADR close not found; reports range \u22124.91% to \u22124.93%",
-  "source": "https://www.tradingview.com/news/gurufocus:6ed4cfc3f094b:0-tsmc-stocks-fall-5-22-as-nvidia-s-taiwan-shipment-review-hits-taipei/"
+  "close": 339.04,
+  "change_pct": -0.9,
+  "note": "Close per Yahoo history (quote page shows 337.64); % from one recap, approx",
+  "source": "https://finance.yahoo.com/quote/TSM/history/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "ASML",
   "name": "ASML",
   "group": "AI chips",
-  "close": 1333.57,
-  "change_pct": 0.77,
-  "note": "Nasdaq line; Amsterdam line \u22121.0%",
-  "source": "https://stockanalysis.com/stocks/asml/"
+  "close": null,
+  "change_pct": -0.3,
+  "note": "Close not confirmed; % from one recap",
+  "source": "https://strategitz.substack.com/p/global-markets-close-december-8-2026"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "PLTR",
   "name": "Palantir",
   "group": "AI software",
-  "close": 177.56,
-  "change_pct": -0.2,
-  "note": "",
-  "source": "https://finviz.com/stock?t=PLTR"
+  "close": 184.42,
+  "change_pct": 3.86,
+  "note": "Software rebound",
+  "source": "https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-9-2026/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "ORCL",
   "name": "Oracle",
   "group": "AI software",
-  "close": 94.04,
-  "change_pct": -3.57,
-  "note": "Yahoo lists close 94.45; another report \u22122.79%",
-  "source": "https://news.jkn.co.kr/editions/english/post/1150217"
+  "close": 97.18,
+  "change_pct": 2.51,
+  "note": "Yahoo history shows 94.85; most sources 97.18",
+  "source": "https://www.morningstar.com/stocks/xnys/orcl/quote"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "CRM",
   "name": "Salesforce",
   "group": "AI software",
-  "close": 180.21,
-  "change_pct": -0.01,
-  "note": "One outlier report shows +3.05%",
-  "source": "https://finviz.com/stock?t=CRM"
+  "close": 183.38,
+  "change_pct": 1.76,
+  "note": "",
+  "source": "https://finance.yahoo.com/quote/CRM/"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "SNOW",
   "name": "Snowflake",
   "group": "AI software",
   "close": null,
   "change_pct": null,
-  "note": "No confirmed Dec 7 close found",
-  "source": "https://finviz.com/stock?t=SNOW"
+  "note": "Up ~7-8% intraday on upgrades; close not confirmed",
+  "source": "https://www.gurufocus.com/news/9245062/why-snowflake-snow-stock-is-up-today-canaccord-says-selloff-went-too-far"
  },
  {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "ticker": "NET",
   "name": "Cloudflare",
   "group": "AI software",
-  "close": 372.46,
-  "change_pct": -3.01,
+  "close": 376.0,
+  "change_pct": 3.78,
   "note": "",
-  "source": "https://news.jkn.co.kr/editions/english/post/1150236"
+  "source": "https://wisevoter.com/world/us/2026/12/09/cloudflare-shares-rise-hyperliquid-perpetual-trading"
  }
 ]

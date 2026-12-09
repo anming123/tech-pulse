@@ -16,6 +16,14 @@
   "source": "https://www.the-inroad.com/off-cycle-internships/machine-learning-and-ai/netherlands"
  },
  {
+  "date": "2027-05-01",
+  "milestone": "Booking.com September 2027 internship applications open",
+  "target": "Sep 2027",
+  "kind": "Window opens",
+  "note": "Estimate: Booking.com says the process for the September programme opens in May 2027 (day not given).",
+  "source": "https://careers.booking.com/early-careers/"
+ },
+ {
   "date": "2027-06-15",
   "milestone": "Aim to have a September 2027 internship signed",
   "target": "Sep 2027",
@@ -24,20 +32,20 @@
   "source": "https://www.extern.com/post/when-to-apply-for-internships-guide"
  },
  {
-  "date": "2027-09-01",
-  "milestone": "Internship 1 starts",
-  "target": "Sep 2027",
-  "kind": "Start",
-  "note": "Your first internship window.",
-  "source": ""
- },
- {
   "date": "2027-08-15",
   "milestone": "Thesis/off-cycle roles for a February start start appearing",
   "target": "Feb 2028",
   "kind": "Window opens",
   "note": "Same 3\u20136 month lead time, counted back from February.",
   "source": "https://www.the-inroad.com/off-cycle-internships/machine-learning-and-ai/netherlands"
+ },
+ {
+  "date": "2027-09-01",
+  "milestone": "Internship 1 starts",
+  "target": "Sep 2027",
+  "kind": "Start",
+  "note": "Your first internship window.",
+  "source": ""
  },
  {
   "date": "2027-10-15",
